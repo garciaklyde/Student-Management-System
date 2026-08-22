@@ -27,16 +27,6 @@ This project focuses on applying core OOP concepts by creating and managing mult
 * Searching Objects
 * Basic Data Validation
 
-## Project Structure
-
-```text
-Student-Management-System/
-├── Main.java
-├── Student.java
-├── StudentManager.java
-└── .gitignore
-```
-
 ### `Student.java`
 
 Represents an individual student and manages the student's own information and grade.
